@@ -1,3 +1,1 @@
-# iff
-
 The `iff` function...
