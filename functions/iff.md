@@ -14,6 +14,6 @@ Depending on the result of evaluating the predicate expression, the `iff` functi
 |---|---|---|
 ||iff(`` ` ``true`` ` ``, `` ` ``true`` ` ``, `` ` ``false`` ` ``)|true|
 ||iff(`` ` ``false`` ` ``, `` ` ``true`` ` ``, `` ` ``false`` ` ``)|false|
-|{ "eval": true, "true": "truthy", "false": "falsy" }|iff(eval, true, false)|"truthy"|
-|{ "eval": false, "true": "truthy", "false": "falsy" }|iff(eval, true, false)|"falsy"|
+|`{ "eval": true, "true": "truthy", "false": "falsy" }`|`iff(eval, true, false)`|`"truthy"`|
+|`{ "eval": false, "true": "truthy", "false": "falsy" }`|`iff(eval, true, false)`|`"falsy"`|
 ```
